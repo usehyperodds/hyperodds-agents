@@ -78,7 +78,7 @@ export interface FairSource {
   venue: string;
   /** What was read there: an options surface, realized volatility, or the matched market's title. */
   label: string;
-  /** `deribit`, `bybit`, `cboe`, `hl-realized-vol`, or `pm:<id>` and `kx:<ticker>` for a matched market. */
+  /** `deribit`, `bybit`, `hl-realized-vol`, or `pm:<id>` and `kx:<ticker>` for a matched market. */
   name: string;
   p: number;
   weight: number;

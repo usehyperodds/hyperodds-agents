@@ -131,7 +131,7 @@ A market's `kind` says what it asks, such as `price_binary`, `contest_winner` or
 market settles by `settlesBy`, the latest it can; `settles` gives whichever applies. Every answer
 carries `asOf`, the time it was put together.
 
-Price markets take their fair line from Deribit, Bybit and Cboe option surfaces, or from realized
+Price markets take their fair line from Deribit and Bybit option surfaces, or from realized
 volatility on Hyperliquid perps. Sports and events take theirs from matched Polymarket and Kalshi
 quotes. Fair lines are estimates, and two fields say how far to trust one: `fairConfidence`, from 0
 to 1, and `singleSource`, true when one quote sets the line. A line read from an option surface
